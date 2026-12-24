@@ -1,10 +1,24 @@
 const Timeline = () => {
   const events = [
     {
-        year: "January 2026 - Present",
-        title: "Research Assistant @ PALM Lab @ USF",
-        description:
-            "Study how input modality affects reasoning in vision-language models using zero-shot evaluation on GSM8K. Analyze text vs image inputs using models like Qwen2-VL and LLaVA, and develop evaluation pipelines to assess accuracy, failure modes, and modality bias."
+      year: "Fall 2026 – Present", title: "Honors Thesis Researcher · USF",
+      description: "Studying how language models transfer problem-solving methods across scientific fields."
+    },
+    {
+      year: "July 2026 – Present", title: "Researcher · RAISE Lab",
+      description: "Testing how vision-language models respond to conflicts between images and text."
+    },
+    {
+      year: "June 2026 – Present", title: "Peer Tutor · Bellini College",
+      description: "Approved to tutor 11 undergraduate courses across programming, mathematics and physics."
+    },
+    {
+      year: "June – August 2026", title: "Vice President · WiCSE",
+      description: "Coordinated mentorship and professional development activities for Women in Computer Science & Engineering at USF."
+    },
+    {
+      year: "January – June 2026", title: "Undergraduate Research Assistant · PALM Lab",
+      description: "Built evaluation pipelines for mathematical reasoning and presented our results at the USF UR2PhD Symposium."
     },
     { year: "August 2025 - December 2025", title: "Peer Health Educator", description: "Promoted student well-being through workshops, events, and peer education focused on mental health, stress, sleep, and overall wellness, gained valuable communication skills."
     },
@@ -19,7 +33,7 @@ const Timeline = () => {
         year: "August 2024",
         title: "Started my B.S. in Computer Science at USF",
         description:
-            "Began my CS journey as an Honors student at the University of South Florida as a Green & Gold Presidential Award recipient Expected graduation: Spring 2027."
+            "Joined the Judy Genshaft Honors College as a Green & Gold Presidential Award recipient."
     },
      {
         year: "December 2023 - April 2024",
@@ -40,7 +54,7 @@ const Timeline = () => {
         <div className="flex justify-center w-full md:w-1/2">
             <img
                 src="snaphshots.jpg"
-                className="max-w-xs sm:max-w-sm md:max-w-md rounded-lg object-contain"
+                className="w-full max-w-md rounded-lg object-contain"
             />
         </div>
 

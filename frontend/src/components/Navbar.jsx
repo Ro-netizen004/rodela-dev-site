@@ -6,6 +6,7 @@ const Navbar = () => {
 
   const navLinks = [
     { name: "Home", href: "#home" },
+    { name: "Research", href: "#research" },
     { name: "About", href: "#about" },
     { name: "Education", href: "#education"},
     { name: "Projects", href: "#projects" },
@@ -21,15 +22,15 @@ const Navbar = () => {
         {/* Logo */}
         <a href="#home" className="text-base font-semibold text-black">
         <img
-          src="My_Logo.jpg"
+          src="My_Logo.jpg" alt="Rodela Ghosh home"
           className="w-40 h-38 mt-2 object-contain transition-transform duration-300 hover:scale-105"
         />
       </a>
 
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center space-x-8">
-          <ul className="flex space-x-8 text-sm text-black">
+        <div className="hidden lg:flex items-center space-x-5">
+          <ul className="flex space-x-5 text-sm text-black">
             {navLinks.map(({ name, href }) => (
               <li key={name}>
                 <a
@@ -56,7 +57,7 @@ const Navbar = () => {
 
         {/* Mobile Hamburger */}
         <button
-          className="md:hidden"
+          className="lg:hidden"
           onClick={toggleMenu}
           aria-label="Toggle menu"
         >
@@ -77,7 +78,7 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden px-6 pt-1 pb-3 bg-white border-t border-gray-200 text-sm text-black text-center">
+        <div className="lg:hidden px-6 pt-1 pb-3 bg-white border-t border-gray-200 text-sm text-black text-center">
           <ul className="space-y-2">
             {navLinks.map(({ name, href }) => (
               <li key={name}>

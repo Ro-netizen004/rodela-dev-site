@@ -1,4 +1,4 @@
-import { FaYoutube, FaChessKnight, FaGithub } from "react-icons/fa";
+import { FaYoutube, FaChessKnight } from "react-icons/fa";
 
 const About = () => {
   return (
@@ -19,60 +19,36 @@ const About = () => {
         {/* Right side: text */}
         <div className="md:w-2/3 text-center md:text-left">
             <img src = "intro.jpg" className="mb-2"/>
-          <p className="text-sm sm:text-base md:text-lg leading-relaxed text-black font-thin">
-            I'm a CS student at USF who loves building cool web apps, messing around with game design, and dabbling in machine learning. I’m always learning new tech, experimenting with projects, and trying to make things a little more fun.
+          <p className="text-base md:text-lg leading-relaxed">
+            I’m an honors student in Tampa and a researcher at USF’s RAISE Lab.
+            I like designing experiments that reveal what information a model actually uses.
+            I’m especially curious about how robots learn what to pay attention to as
+            they interact with unfamiliar environments.
           </p>
         </div>
       </section>
 
-      {/* Skills / Interests Section */}
-      <section className="py-24 px-6 md:px-20 max-w-6xl mx-auto">
-        <h2 className="text-2xl sm:text-3xl font-semibold mb-12 text-center">
-          What I’m Into
+      <section className="py-12 px-6 max-w-6xl mx-auto">
+        <h2 className="text-2xl sm:text-3xl font-semibold mb-10 text-center">
+          Beyond the lab
         </h2>
-
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
           <div className="bg-gray-100 p-6 rounded-xl shadow-lg hover:shadow-gray-400 transition-all duration-300">
-            <h3 className="text-xl font-semibold mb-2">Web Stuff</h3>
+            <h3 className="text-xl font-semibold mb-2">Peer tutoring</h3>
             <p className="text-gray-700 text-sm">
-              React, Node.js, Express, Tailwind, Supabase—basically building apps that actually work.
+              At USF’s Bellini College, I help students debug programs, work through proofs and make sense of algorithms.
             </p>
-          </div>
-          <div className="bg-gray-100 p-6 rounded-xl shadow-lg hover:shadow-gray-400 transition-all duration-300">
-            <h3 className="text-xl font-semibold mb-2">Machine Learning</h3>
-            <p className="text-gray-700 text-sm">
-              Playing with Python, scikit-learn, and creating models that predict stuff.
-            </p>
-          </div>
-          <div className="bg-gray-100 p-6 rounded-xl shadow-lg hover:shadow-gray-400 transition-all duration-300">
-            <h3 className="text-xl font-semibold mb-2">Game Design</h3>
-            <p className="text-gray-700 text-sm">
-              Unity, 2D/3D projects, and just having fun with interactive design.
-            </p>
-          </div>
-          <div className="bg-gray-100 p-6 rounded-xl shadow-lg hover:shadow-gray-400 transition-all duration-300">
-            <h3 className="text-xl font-semibold mb-2">Hackathons</h3>
-            <p className="text-gray-700 text-sm">
-              AI Cancer Cell Classifier, Bocky the Book —basically building stuff fast and learning a ton.
-            </p>
-            <a
-                    href="https://github.com/Ro-netizen004"
-                    className="inline-flex items-center justify-center w-8 h-8  text-sm"
-                >
-                    <FaGithub className="text-lg text-black hover:text-orange-500" />
-             </a>
-
           </div>
           <div className="bg-gray-100 p-6 rounded-xl shadow-lg hover:shadow-gray-400 transition-all duration-300">
             <h3 className="text-xl font-semibold mb-2 flex items-center gap-2">
-                Other Fun Stuff
+                Art and volunteering
                 </h3>
 
                 <p className="text-gray-700 text-sm">
-                Art, my YouTube channel, volunteering, and just trying new things.
+                I share my artwork on YouTube. At USF, I’ve also volunteered as a peer health educator.
                 </p>
                 <a
-                    href="https://www.youtube.com/@artooze9707"
+                    aria-label="Art on YouTube" href="https://www.youtube.com/@artooze9707"
                     className="inline-flex items-center justify-center w-8 h-8  text-sm"
                 >
                     <FaYoutube className="text-lg text-black hover:text-orange-500" />
@@ -83,10 +59,10 @@ const About = () => {
           <div className="bg-gray-100 p-6 rounded-xl shadow-lg hover:shadow-gray-400 transition-all duration-300">
             <h3 className="text-xl font-semibold mb-2">Chess</h3>
             <p className="text-gray-700 text-sm">
-              I love chess! Have been playing for two years now, improving ever since.
+              I play chess online. You can find me on Chess.com as rutichur.
             </p>
             <a
-                    href="https://www.chess.com/member/rutichur"
+                    aria-label="Chess profile" href="https://www.chess.com/member/rutichur"
                     className="inline-flex items-center justify-center w-8 h-8  text-sm"
                 >
                     <FaChessKnight className="text-lg text-black hover:text-orange-500" />

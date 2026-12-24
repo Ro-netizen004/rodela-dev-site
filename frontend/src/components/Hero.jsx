@@ -2,11 +2,9 @@ import { useEffect, useState } from "react";
 import Info from "./Info";
 
 const typingPhrases = [
-  "Computer Science Student at USF",
-  "Full-Stack Developer",
-  "Exploring Game Design",
-  "Machine Learning Enthusiast",
-  "Always Learning & Building",
+  "Computer Science at USF",
+  "Vision-language research",
+  "Robotics simulation",
 ];
 
 const Hero = ({ scrollToSection }) => {
@@ -51,16 +49,17 @@ const Hero = ({ scrollToSection }) => {
 
         {/* Text Section */}
         <div className="text-left max-w-xl w-full space-y-6">
-          <h2 className="text-lg sm:text-xl md:text-2xl font-light text-gray-700 tracking-wide">
+          <h2 className="min-h-14 text-lg sm:text-xl md:text-2xl font-light text-gray-700 tracking-wide">
             {text}
             <span className="blinking-cursor">|</span>
           </h2>
 
-          <p className="text-sm sm:text-base text-gray-600 leading-relaxed font-thin">
-            I'm Rodela. I build intuitive, scalable web applications that focus on user
-            experience. While I specialize in full-stack development, I'm also
-            curious about the intersections of technology — from interactive
-            design to AI, and beyond.
+          <h1 className="text-4xl sm:text-5xl font-bold tracking-tight">Hi, I’m Rodela Ghosh.</h1>
+          <p className="text-base text-gray-700 leading-relaxed">
+            I’m a computer science student at the University of South Florida.
+            I love figuring out how AI models interpret images and text, building
+            websites, and getting simulated robots to find their way around.
+            I also enjoy making art and playing chess.
           </p>
 
           <div className="flex gap-4 sm:gap-6 flex-wrap pt-2">
@@ -71,10 +70,10 @@ const Hero = ({ scrollToSection }) => {
               View Projects
             </button>
             <button
-              onClick={() => scrollToSection("contact")}
+              onClick={() => scrollToSection("research")}
               className="border border-gray-400 px-4 py-2 rounded-full text-sm hover:bg-black hover:text-white hover:border-black transition-all duration-300"
             >
-              Contact Me
+              View Research
             </button>
           </div>
         </div>

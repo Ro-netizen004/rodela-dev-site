@@ -8,26 +8,26 @@ const Info = () => {
       <div className="w-full bg-black text-white mt-14 text-xs sm:text-sm px-4 md:px-20 py-8 flex flex-col sm:flex-row justify-between gap-20 sm:gap-6">
         
         {/* Info Details */}
-        <div className="flex flex-wrap gap-10 sm:gap-20 px-20">
+        <div className="flex flex-wrap gap-6 sm:gap-10">
           <div>
             <div className="font-medium">Education</div>
             <div>CS @ USF</div>
           </div>
           <div>
-            <div className="font-medium">Level</div>
-            <div>Undergraduate</div>
+            <div className="font-medium">Graduation</div>
+            <div>Expected May 2027</div>
           </div>
           <div>
-            <div className="font-medium">Communities</div>
-            <div>Honors College @ USF</div>
+            <div className="font-medium">College</div>
+            <div>Judy Genshaft Honors College</div>
           </div>
           <div>
             <div className="font-medium">GPA</div>
-            <div>3.93</div>
+            <div>3.96 / 4.00</div>
           </div>
           <div>
-            <div className="font-medium">Engineering Focus</div>
-            <div>Full-Stack Developer | ML & Systems Engineering | USF Researcher</div>
+            <div className="font-medium">Research</div>
+            <div>Multimodal reasoning and reliability</div>
           </div>
           
         </div>

@@ -6,8 +6,8 @@ import { sampleProjects } from "../data/projectData";
 const Projects = () => {
   const [showOthers, setShowOthers] = useState(false);
 
-  const featured = sampleProjects.slice(0, 3);
-  const others = sampleProjects.slice(3);
+  const featured = sampleProjects.slice(0, 4);
+  const others = sampleProjects.slice(4);
 
   const ProjectCard = ({ project, featured = false }) => (
     <article
@@ -24,7 +24,7 @@ const Projects = () => {
         </span>
       )}
 
-      <h2 className="text-lg md:text-xl font-semibold mb-2">
+      <h2 className={`text-lg md:text-xl font-semibold mb-2 ${featured ? "pr-20" : ""}`}>
         {project.title}
       </h2>
 
@@ -43,15 +43,15 @@ const Projects = () => {
         ))}
       </div>
 
-      <div className="flex items-center gap-4">
+      {project.link && <div className="flex items-center gap-4">
         <a
           href={project.link}
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 text-sm font-medium text-gray-800 hover:text-black transition"
         >
-          <FaGithub />
-          Code
+          {project.linkLabel ? <FiExternalLink /> : <FaGithub />}
+          {project.linkLabel ?? "Code"}
         </a>
 
         {project.site && (
@@ -62,16 +62,15 @@ const Projects = () => {
             className="inline-flex items-center gap-2 text-sm font-medium text-gray-800 hover:text-black transition"
           >
             <FiExternalLink />
-            Live
+            {project.siteLabel ?? "Live"}
           </a>
         )}
-      </div>
+      </div>}
     </article>
   );
 
   return (
     <section
-      id="projects"
       className="bg-white text-gray-900 font-sans px-6 md:px-12 max-w-7xl mx-auto py-20"
     >
       {/* Header */}
@@ -80,7 +79,7 @@ const Projects = () => {
           Projects
         </h1>
         <p className="text-gray-500 text-sm md:text-base max-w-2xl mx-auto">
-          A selection of full-stack applications, ML systems, and research projects.
+          Robotics, computer vision, machine learning, and web development.
         </p>
       </div>
 
@@ -111,7 +110,7 @@ const Projects = () => {
         className={`
           grid gap-6 md:grid-cols-2 lg:grid-cols-3
           transition-all duration-500 overflow-hidden
-          ${showOthers ? "max-h-[2000px] opacity-100" : "max-h-0 opacity-0"}
+          ${showOthers ? "max-h-none opacity-100" : "max-h-0 opacity-0"}
         `}
       >
         {showOthers &&

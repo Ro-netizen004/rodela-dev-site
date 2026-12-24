@@ -1,22 +1,56 @@
 export const sampleProjects = [
   {
-  id: 12,
-  title: "Vision-Language Model Modality Research",
-  description:
-    "Conducted research on multimodal reasoning in vision-language models, building evaluation pipelines for zero-shot benchmarking on GSM8K across text-only, image-based, and modality-mismatch inputs. Analyzed model behavior across Qwen2-VL and LLaVA models, identifying performance degradation and modality bias under conflicting inputs. Developed automated evaluation scripts for large-scale experimental analysis and error categorization.",
-  link: "https://github.com/Ro-netizen004/vlm-modality-research",
-  site: "VLM_GSM8K_Poster.pdf",
-  tech: ["Python", "PyTorch", "LLMs", "Data Analysis", "Research"]
-},
+    id: 14,
+    title: "Autonomous Hallway Navigation",
+    description:
+      "Built a differential-drive robot in MuJoCo that uses two rangefinders to steer down a 10 m hallway. I tested five proportional gains from the same off-center start to see how steering strength affected overshoot and how quickly the robot returned to the center.",
+    link: "https://github.com/Ro-netizen004/mujoco-autonomous-navigation",
+    site: "https://github.com/Ro-netizen004/mujoco-autonomous-navigation/blob/main/media/hallway.gif",
+    siteLabel: "Demo",
+    tech: ["Python", "MuJoCo", "NumPy", "Feedback Control"]
+  },
+  {
+    id: 13,
+    title: "Seam Carving for Image Resizing",
+    description:
+      "Implemented a content-aware image resizing algorithm that removes a thin path of low-energy pixels at each step. This lets the image shrink while preserving prominent edges and details in areas with higher visual contrast.",
+    link: "https://colab.research.google.com/drive/1izHxWu5WNUpQb4QUR6tJ5tcRx8rc4pQw?usp=sharing",
+    linkLabel: "Colab notebook",
+    tech: ["Python", "Computer Vision", "Image Processing"]
+  },
+  {
+    id: 12,
+    title: "Search and Reinforcement Learning",
+    description: "Implemented minimax with alpha-beta pruning for adversarial play in Pacman. In Gridworld, I implemented value iteration, prioritized sweeping and tabular Q-learning with epsilon-greedy exploration.",
+    tech: ["Python", "Pacman", "Gridworld", "Reinforcement Learning"]
+  },
   {
   id: 11,
   title: "WiCSE Full-Stack Website Platform",
   description:
-    "Led development of the official Women in Computer Science & Engineering (WiCSE) website at USF using React and Tailwind CSS. Built a scalable content system for events and resources, integrated Supabase for structured data storage, and implemented Google Calendar API for real-time event synchronization. Contributed to 'Coffee with WiCSE,' a mentorship system using Microsoft Bookings and cloud-based mentor management, connecting students with 20+ industry mentors across multiple companies.",
+    "Built and maintained the USF WiCSE website with React and Tailwind CSS. I integrated Google Calendar to display chapter events and maintained a Supabase database of more than 20 industry mentors for Coffee with WiCSE.",
   link: "https://github.com/Ro-netizen004/WICSE-website",
   site: "https://wicse-website.onrender.com/",
   tech: ["React", "Tailwind", "Supabase", "Google Calendar API", "Full-Stack"]
 },
+  {
+    id: 15,
+    title: "Billiard Ball Detection and Feature Matching",
+    description: "Implemented the circular Hough transform from scratch to locate billiard balls. I also matched image features with SIFT and used RANSAC to reject inconsistent matches.",
+    tech: ["Computer Vision", "SIFT", "RANSAC"]
+  },
+  {
+    id: 16,
+    title: "Evaluating Reward Models with RewardBench",
+    description: "Divyansh Maurya and I compared ArmoRM, Zephyr, DeBERTa and Qwen across RewardBench categories. We examined where models differed in their judgments of safety and refusals.",
+    tech: ["LLM Evaluation", "RewardBench"]
+  },
+  {
+    id: 17,
+    title: "EventHub Ticketing System",
+    description: "Worked with Yasir Syed on an event ticketing system. I reviewed three project call transcripts to trace requirements for ticket purchases, event discovery and order history, then revised the C4 diagrams.",
+    tech: ["Structurizr", "Software Architecture"]
+  },
   {
     id: 10,
     title: "FuelSense – ML Prediction System",

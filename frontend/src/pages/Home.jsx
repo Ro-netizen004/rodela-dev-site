@@ -1,6 +1,5 @@
 import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
-import Info from "../components/Info";
 import Projects from "./Projects";
 import Contact from "./Contact";
 import Footer from "./Footer";
@@ -24,7 +23,7 @@ const Home = () => {
       {/* About Section */}
       <section
         id="about"
-        className="min-h-screen text-gray-800 font-sans scroll-mt-24"
+        className="text-gray-800 font-sans scroll-mt-24"
       >
         <div className="max-w-6xl mx-auto px-8 md:px-20">
           <About />
@@ -33,7 +32,7 @@ const Home = () => {
       
       <section
         id="education"
-        className="min-h-screen text-gray-800 font-sans scroll-mt-24"
+        className="text-gray-800 font-sans scroll-mt-24"
       >
         <div className="max-w-6xl mx-auto px-8 md:px-20">
           <Education />
@@ -43,7 +42,7 @@ const Home = () => {
       {/* Projects Section */}
       <section
         id="projects"
-        className="min-h-screen bg-white text-gray-800 font-sans py-0"
+        className="scroll-mt-24 bg-white text-gray-800 font-sans py-0"
       >
         <div className="max-w-6xl mx-auto px-8 md:px-20">
           <Projects />
@@ -64,7 +63,7 @@ const Home = () => {
       <Footer />
 
       {/* Styles */}
-      <style jsx>{`
+      <style>{`
         .blinking-cursor {
           font-weight: 400;
           font-size: 1.25rem;
