@@ -1,39 +1,6 @@
-import { useEffect, useState } from "react";
 import Info from "./Info";
 
-const typingPhrases = [
-  "Computer Science at USF",
-  "Vision-language research",
-  "Robotics simulation",
-];
-
 const Hero = ({ scrollToSection }) => {
-  const [text, setText] = useState("");
-  const [phraseIndex, setPhraseIndex] = useState(0);
-  const [charIndex, setCharIndex] = useState(0);
-  const [deleting, setDeleting] = useState(false);
-
-  useEffect(() => {
-    const currentPhrase = typingPhrases[phraseIndex];
-    let timeout;
-
-    if (!deleting && charIndex <= currentPhrase.length) {
-      timeout = setTimeout(() => setCharIndex(charIndex + 1), 100);
-    } else if (deleting && charIndex >= 0) {
-      timeout = setTimeout(() => setCharIndex(charIndex - 1), 50);
-    } else if (!deleting && charIndex > currentPhrase.length) {
-      timeout = setTimeout(() => setDeleting(true), 1500);
-    } else if (deleting && charIndex < 0) {
-      setDeleting(false);
-      setPhraseIndex((prev) => (prev + 1) % typingPhrases.length);
-      setCharIndex(0);
-    }
-
-    setText(currentPhrase.substring(0, Math.max(charIndex, 0)));
-
-    return () => clearTimeout(timeout);
-  }, [charIndex, deleting, phraseIndex]);
-
   return (
     <section
       id="home"
@@ -49,12 +16,9 @@ const Hero = ({ scrollToSection }) => {
 
         {/* Text Section */}
         <div className="text-left max-w-xl w-full space-y-6">
-          <h2 className="min-h-14 text-lg sm:text-xl md:text-2xl font-light text-gray-700 tracking-wide">
-            {text}
-            <span className="blinking-cursor">|</span>
-          </h2>
-
-          <h1 className="text-4xl sm:text-5xl font-bold tracking-tight">Hi, I’m Rodela Ghosh.</h1>
+          <h1>
+            <img src="/intro.jpg" alt="Hey, I’m Rodela!" className="w-full max-w-sm" />
+          </h1>
           <p className="text-base text-gray-700 leading-relaxed">
             I’m a computer science student at the University of South Florida.
             I love figuring out how AI models interpret images and text, building

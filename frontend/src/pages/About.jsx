@@ -18,10 +18,9 @@ const About = () => {
 
         {/* Right side: text */}
         <div className="md:w-2/3 text-center md:text-left">
-            <img src = "intro.jpg" className="mb-2"/>
           <p className="text-base md:text-lg leading-relaxed">
-            I’m an honors student in Tampa and a researcher at USF’s RAISE Lab.
-            I like designing experiments that reveal what information a model actually uses.
+            At USF’s RAISE Lab, I design experiments to find out which clues AI models
+            rely on when images and text disagree.
             I’m especially curious about how robots learn what to pay attention to as
             they interact with unfamiliar environments.
           </p>

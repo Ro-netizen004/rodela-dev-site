@@ -61,25 +61,6 @@ const Home = () => {
       </section>
 
       <Footer />
-
-      {/* Styles */}
-      <style>{`
-        .blinking-cursor {
-          font-weight: 400;
-          font-size: 1.25rem;
-          color: #374151;
-          animation: blink 1s step-start infinite;
-        }
-
-        @keyframes blink {
-          0%, 50% {
-            opacity: 1;
-          }
-          51%, 100% {
-            opacity: 0;
-          }
-        }
-      `}</style>
     </div>
   );
 };
